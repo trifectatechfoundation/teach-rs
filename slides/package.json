@@ -1,10 +1,10 @@
 {
   "private": true,
   "dependencies": {
-    "@slidev/cli": "^53.0.0",
+    "@slidev/cli": "^53.4.0",
     "@slidev/theme-default": "^0.25.0",
     "@slidev/theme-seriph": "^0.25.0",
-    "playwright-chromium": "^1.63.0",
+    "playwright-chromium": "^1.66.0",
     "slidev-theme-teach-rs": "0.0.1"
   },
   "name": "the-full-teach-rs-track",
@@ -22,5 +22,13 @@
     "dev-4_3": "slidev 4_3-asynchronous-multitasking.md",
     "dev-5_1": "slidev 5_1-rust-for-web.md",
     "dev-6_1": "slidev 6_1-foreign-function-interface.md"
+  },
+  "overrides": {
+    "monaco-editor": {
+      "dompurify": "^3.5.1"
+    },
+    "pptxgenjs": {
+      "image-size": "^2.0.3"
+    }
   }
 }
