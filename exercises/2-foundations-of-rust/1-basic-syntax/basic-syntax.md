@@ -2,6 +2,7 @@
 
 <a href="/slides/2_1/" target="_blank">Slides</a>
 
+Review [functions](https://doc.rust-lang.org/book/ch03-03-how-functions-work.html) and [control flow](https://doc.rust-lang.org/book/ch03-05-control-flow.html) in the Rust Book, or practise with the [Rustlings functions exercises](https://github.com/rust-lang/rustlings/tree/main/exercises/02_functions).
 
 ## Exercise 2.1.1: Basic Syntax
 

@@ -2,6 +2,7 @@
 
 <a href="/slides/2_5/" target="_blank">Slides</a>
 
+Review [closures](https://doc.rust-lang.org/book/ch13-01-closures.html) in the Rust Book. For the config reader, see how [trait objects enable dynamic dispatch](https://doc.rust-lang.org/book/ch18-02-trait-objects.html).
 
 ## Exercise 2.5.1: Config Reader
 
