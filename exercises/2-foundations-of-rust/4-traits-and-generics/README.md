@@ -2,6 +2,7 @@
 
 <a href="/slides/2_4/" target="_blank">Slides</a>
 
+Before implementing `LocalStorageVec`, review [generic data types](https://doc.rust-lang.org/book/ch10-01-syntax.html) in the Rust Book and practise [implementing traits in Rustlings](https://github.com/rust-lang/rustlings/tree/main/exercises/15_traits).
 
 ## Exercise 2.4.1: Local Storage Vec
 

@@ -2,10 +2,11 @@
 
 <a href="/slides/2_2/" target="_blank">Slides</a>
 
+The Rust Book explains [how values move](https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html) and [how borrowing works](https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html).
 
 ## Exercise 2.2.1: Move Semantics
 
-*This exercise is adapted from the [move semantics exercise](https://github.com/rust-lang/rustlings/tree/main/exercises/move_semantics) from Rustlings*
+*This exercise is adapted from the [move semantics exercise](https://github.com/rust-lang/rustlings/tree/main/exercises/06_move_semantics) from Rustlings*
 
 While inside the `exercises/2-foundations-of-rust/2-ownership-and-references/1-move-semantics` folder, to get started, run:
 ```bash

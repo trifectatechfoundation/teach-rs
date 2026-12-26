@@ -2,6 +2,7 @@
 
 <a href="/slides/2_3/" target="_blank">Slides</a>
 
+For the first two exercises, review [recoverable errors with `Result`](https://doc.rust-lang.org/book/ch09-02-recoverable-errors-with-result.html) in the Rust Book or try the [Rustlings error handling exercises](https://github.com/rust-lang/rustlings/tree/main/exercises/13_error_handling).
 
 ## Exercise 2.3.1: Error propagation
 
